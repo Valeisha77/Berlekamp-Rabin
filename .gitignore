@@ -1,0 +1,16 @@
+# Объектные файлы и исполняемые файлы
+*.o
+*.out
+berlekamp
+*.exe
+
+# Логи и временные файлы программы
+berlekamp_log.txt
+berlekamp_verbose_steps.txt
+*.txt
+
+# IDE и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
